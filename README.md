@@ -1,12 +1,26 @@
-# React + Vite
+# Login Form
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um simples e estilizado formulário de login desenvolvido com **React** e **Vite**, utilizando **React Icons** para melhor experiência visual.  
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias Utilizadas
+- [React](https://react.dev/) — Biblioteca JavaScript para construção de interfaces.
+- [Vite](https://vitejs.dev/) — Ferramenta de build rápida e moderna.
+- [React Icons](https://react-icons.github.io/react-icons/) — Ícones prontos para React.
+- [ESLint](https://eslint.org/) — Padronização e verificação de código.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📂 Estrutura do Projeto
+- **LoginForm.jsx** — Componente principal do formulário.
+- **LoginForm.css** — Estilização do formulário.
+- **package.json** — Configurações e dependências do projeto.
 
-## Expanding the ESLint configuration
+[loginform.webm](https://github.com/user-attachments/assets/ce68d6df-f17e-4700-b18e-d5491b3f13ee)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Dependências
+```bash
+"react": "^19.1.1"
+"react-dom": "^19.1.1"
+"react-icons": "^5.5.0"
+
+
+
+
